@@ -44,6 +44,9 @@ TagManager:
   - name: mapa
     uniqueID: 3975774023
     locked: 0
+  - name: mapa arriba
+    uniqueID: 1262712535
+    locked: 0
   - name: pjs
     uniqueID: 2879749101
     locked: 0
