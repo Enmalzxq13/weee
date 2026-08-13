@@ -1,0 +1,1612 @@
+fileFormatVersion: 2
+guid: 0cc2ba3d9c19ea948a0fb56f79686bbf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8323154932751783499
+    second: Cat Sprite Sheet-export_0
+  - first:
+      213: -5415310488692047896
+    second: Cat Sprite Sheet-export_1
+  - first:
+      213: 1304424764732434761
+    second: Cat Sprite Sheet-export_2
+  - first:
+      213: -5132296542553873213
+    second: Cat Sprite Sheet-export_3
+  - first:
+      213: -911747234760912956
+    second: Cat Sprite Sheet-export_4
+  - first:
+      213: 4114131870033367776
+    second: Cat Sprite Sheet-export_5
+  - first:
+      213: 4086745113199988424
+    second: Cat Sprite Sheet-export_6
+  - first:
+      213: -1366379089285508143
+    second: Cat Sprite Sheet-export_7
+  - first:
+      213: -8139159515590756793
+    second: Cat Sprite Sheet-export_8
+  - first:
+      213: 1018643358968701371
+    second: Cat Sprite Sheet-export_9
+  - first:
+      213: -8742555027532214363
+    second: Cat Sprite Sheet-export_10
+  - first:
+      213: -5913636746558315042
+    second: Cat Sprite Sheet-export_11
+  - first:
+      213: -730639665791338670
+    second: Cat Sprite Sheet-export_12
+  - first:
+      213: -1271584007943424286
+    second: Cat Sprite Sheet-export_13
+  - first:
+      213: -5142989883423357233
+    second: Cat Sprite Sheet-export_14
+  - first:
+      213: -4737784858216786894
+    second: Cat Sprite Sheet-export_15
+  - first:
+      213: -6214818717496961934
+    second: Cat Sprite Sheet-export_16
+  - first:
+      213: -5418735474761837446
+    second: Cat Sprite Sheet-export_17
+  - first:
+      213: 6414882385293126413
+    second: Cat Sprite Sheet-export_18
+  - first:
+      213: -4093711044878438726
+    second: Cat Sprite Sheet-export_19
+  - first:
+      213: 5042786738900909023
+    second: Cat Sprite Sheet-export_20
+  - first:
+      213: -6470954842704006569
+    second: Cat Sprite Sheet-export_21
+  - first:
+      213: -6194496988766867492
+    second: Cat Sprite Sheet-export_22
+  - first:
+      213: -3069676432076644687
+    second: Cat Sprite Sheet-export_23
+  - first:
+      213: 1616774584923473089
+    second: Cat Sprite Sheet-export_24
+  - first:
+      213: -8180873772625487321
+    second: Cat Sprite Sheet-export_25
+  - first:
+      213: -4120986805920147450
+    second: Cat Sprite Sheet-export_26
+  - first:
+      213: 1444437291471250905
+    second: Cat Sprite Sheet-export_27
+  - first:
+      213: -451723188005548944
+    second: Cat Sprite Sheet-export_28
+  - first:
+      213: 679405830238932450
+    second: Cat Sprite Sheet-export_29
+  - first:
+      213: -5493275132234928083
+    second: Cat Sprite Sheet-export_30
+  - first:
+      213: 5126491011016191501
+    second: Cat Sprite Sheet-export_31
+  - first:
+      213: 7979622439586693828
+    second: Cat Sprite Sheet-export_32
+  - first:
+      213: -2327559248310241757
+    second: Cat Sprite Sheet-export_33
+  - first:
+      213: 8740863891566498734
+    second: Cat Sprite Sheet-export_34
+  - first:
+      213: 5213614204984461290
+    second: Cat Sprite Sheet-export_35
+  - first:
+      213: 3311785996960277438
+    second: Cat Sprite Sheet-export_36
+  - first:
+      213: 8414545474291318306
+    second: Cat Sprite Sheet-export_37
+  - first:
+      213: 5531925448994335378
+    second: Cat Sprite Sheet-export_38
+  - first:
+      213: 4802048321650836860
+    second: Cat Sprite Sheet-export_39
+  - first:
+      213: 6812250439602284172
+    second: Cat Sprite Sheet-export_40
+  - first:
+      213: 2179464155535473342
+    second: Cat Sprite Sheet-export_41
+  - first:
+      213: -7082565283390817060
+    second: Cat Sprite Sheet-export_42
+  - first:
+      213: 7104045038993120124
+    second: Cat Sprite Sheet-export_43
+  - first:
+      213: -1768179035596317932
+    second: Cat Sprite Sheet-export_44
+  - first:
+      213: -2423173961578591052
+    second: Cat Sprite Sheet-export_45
+  - first:
+      213: -7472342906717266119
+    second: Cat Sprite Sheet-export_46
+  - first:
+      213: 906906083088379973
+    second: Cat Sprite Sheet-export_47
+  - first:
+      213: -5805677060757204909
+    second: Cat Sprite Sheet-export_48
+  - first:
+      213: -4474794052456990184
+    second: Cat Sprite Sheet-export_49
+  - first:
+      213: -4433259007523144753
+    second: Cat Sprite Sheet-export_50
+  - first:
+      213: 7024266044728511073
+    second: Cat Sprite Sheet-export_51
+  - first:
+      213: 8839577803973125636
+    second: Cat Sprite Sheet-export_52
+  - first:
+      213: 4500826368455624751
+    second: Cat Sprite Sheet-export_53
+  - first:
+      213: 325723072912153158
+    second: Cat Sprite Sheet-export_54
+  - first:
+      213: 4762929741559965220
+    second: Cat Sprite Sheet-export_55
+  - first:
+      213: -3987397652863217309
+    second: Cat Sprite Sheet-export_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_0
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 2879
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b92ac6cfa63e7c80800000000000000
+      internalID: -8323154932751783499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_1
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 2879
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef30155dc3f8d4b0800000000000000
+      internalID: -5415310488692047896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_2
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 2879
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9496912996f3a1210800000000000000
+      internalID: 1304424764732434761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_3
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 2879
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c46c139c7b66c8b0800000000000000
+      internalID: -5132296542553873213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_4
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 2559
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf812b78b2d853f0800000000000000
+      internalID: -911747234760912956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_5
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 2559
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2d3706325581930800000000000000
+      internalID: 4114131870033367776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_6
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 2559
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce49d7270907b830800000000000000
+      internalID: 4086745113199988424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_7
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 2559
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d39d9a2575a90de0800000000000000
+      internalID: -1366379089285508143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_8
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 2239
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746f8fe2b85eb0f80800000000000000
+      internalID: -8139159515590756793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_9
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 2239
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb1e32cecb2f22e00800000000000000
+      internalID: 1018643358968701371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_10
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 2239
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af03a2c5843ca680800000000000000
+      internalID: -8742555027532214363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_11
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 2239
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5e1b6f5ba8eeda0800000000000000
+      internalID: -5913636746558315042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_12
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1919
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25772b5581f3cd5f0800000000000000
+      internalID: -730639665791338670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_13
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1919
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6f678f41d6a5ee0800000000000000
+      internalID: -1271584007943424286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_14
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1919
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc68f1323fd60a8b0800000000000000
+      internalID: -5142989883423357233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_15
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1919
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23493c7f5c1004eb0800000000000000
+      internalID: -4737784858216786894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1599
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2741520dd4780c9a0800000000000000
+      internalID: -6214818717496961934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_17
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1609
+        width: 142
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74530f9bc8ccc4b0800000000000000
+      internalID: -5418735474761837446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_18
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1629
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0bae4bba8d360950800000000000000
+      internalID: 6414882385293126413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_19
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1609
+        width: 162
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe6dec7e773037c0800000000000000
+      internalID: -4093711044878438726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_20
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 1599
+        width: 162
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb3d3a32d39bf540800000000000000
+      internalID: 5042786738900909023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_21
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 1609
+        width: 152
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752b80beadc8236a0800000000000000
+      internalID: -6470954842704006569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_22
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 1619
+        width: 152
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfe25efec9b80aa0800000000000000
+      internalID: -6194496988766867492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_23
+      rect:
+        serializedVersion: 2
+        x: 2339
+        y: 1609
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bedea28c815665d0800000000000000
+      internalID: -3069676432076644687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_24
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1279
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c44e304befef6610800000000000000
+      internalID: 1616774584923473089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_25
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1309
+        width: 152
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a195ed5a2b77e80800000000000000
+      internalID: -8180873772625487321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_26
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1319
+        width: 172
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608de0d75505fc6c0800000000000000
+      internalID: -4120986805920147450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_27
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1309
+        width: 162
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5a87a401cab0410800000000000000
+      internalID: 1444437291471250905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_28
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 1279
+        width: 142
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c4f1267282bb9f0800000000000000
+      internalID: -451723188005548944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_29
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 1289
+        width: 142
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed88b1c00cbd6900800000000000000
+      internalID: 679405830238932450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_30
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 1309
+        width: 132
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2076a13f57f3c3b0800000000000000
+      internalID: -5493275132234928083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_31
+      rect:
+        serializedVersion: 2
+        x: 2339
+        y: 1289
+        width: 132
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e6ad7c964f42740800000000000000
+      internalID: 5126491011016191501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_32
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 959
+        width: 162
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c20d49b4505dbe60800000000000000
+      internalID: 7979622439586693828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_33
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 959
+        width: 162
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326fac21239d2bfd0800000000000000
+      internalID: -2327559248310241757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_34
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 959
+        width: 162
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea31cd6f569cd4970800000000000000
+      internalID: 8740863891566498734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_35
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 959
+        width: 162
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7870c1f7a7a5840800000000000000
+      internalID: 5213614204984461290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_36
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 639
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb32ee051d3d5fd20800000000000000
+      internalID: 3311785996960277438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_37
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 639
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e3185d68876c470800000000000000
+      internalID: 8414545474291318306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_38
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 639
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a204fe2e855cc40800000000000000
+      internalID: 5531925448994335378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_39
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 639
+        width: 152
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c754246918d44a240800000000000000
+      internalID: 4802048321650836860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_40
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 639
+        width: 142
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c862e759ea9f98e50800000000000000
+      internalID: 6812250439602284172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_41
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 639
+        width: 132
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba73672a130f3e10800000000000000
+      internalID: 2179464155535473342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_42
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 319
+        width: 122
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcf9f8566ca5bd90800000000000000
+      internalID: -7082565283390817060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_43
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 319
+        width: 152
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b9f89f253a69260800000000000000
+      internalID: 7104045038993120124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_44
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 349
+        width: 152
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b1dfb098a2677e0800000000000000
+      internalID: -1768179035596317932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_45
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 359
+        width: 142
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcc127de182f5ed0800000000000000
+      internalID: -2423173961578591052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_46
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 319
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f153d67b7ec4890800000000000000
+      internalID: -7472342906717266119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_47
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 319
+        width: 132
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540bf1f074af59c00800000000000000
+      internalID: 906906083088379973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_48
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 319
+        width: 132
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350dee819771e6fa0800000000000000
+      internalID: -5805677060757204909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_49
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 0
+        width: 132
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a354c848656e1c0800000000000000
+      internalID: -4474794052456990184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_50
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 0
+        width: 152
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb384bcb66e972c0800000000000000
+      internalID: -4433259007523144753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_51
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 0
+        width: 152
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a81e360c43b7160800000000000000
+      internalID: 7024266044728511073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_52
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 0
+        width: 152
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406ee3abd2d7caa70800000000000000
+      internalID: 8839577803973125636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_53
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 0
+        width: 172
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2842875cb5267e30800000000000000
+      internalID: 4500826368455624751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_54
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 0
+        width: 172
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ad318b863358400800000000000000
+      internalID: 325723072912153158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_55
+      rect:
+        serializedVersion: 2
+        x: 2009
+        y: 0
+        width: 152
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42623d76d53591240800000000000000
+      internalID: 4762929741559965220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cat Sprite Sheet-export_56
+      rect:
+        serializedVersion: 2
+        x: 2339
+        y: 0
+        width: 132
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3619cdaf5fae9a8c0800000000000000
+      internalID: -3987397652863217309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cat Sprite Sheet-export_0: -8323154932751783499
+      Cat Sprite Sheet-export_1: -5415310488692047896
+      Cat Sprite Sheet-export_10: -8742555027532214363
+      Cat Sprite Sheet-export_11: -5913636746558315042
+      Cat Sprite Sheet-export_12: -730639665791338670
+      Cat Sprite Sheet-export_13: -1271584007943424286
+      Cat Sprite Sheet-export_14: -5142989883423357233
+      Cat Sprite Sheet-export_15: -4737784858216786894
+      Cat Sprite Sheet-export_16: -6214818717496961934
+      Cat Sprite Sheet-export_17: -5418735474761837446
+      Cat Sprite Sheet-export_18: 6414882385293126413
+      Cat Sprite Sheet-export_19: -4093711044878438726
+      Cat Sprite Sheet-export_2: 1304424764732434761
+      Cat Sprite Sheet-export_20: 5042786738900909023
+      Cat Sprite Sheet-export_21: -6470954842704006569
+      Cat Sprite Sheet-export_22: -6194496988766867492
+      Cat Sprite Sheet-export_23: -3069676432076644687
+      Cat Sprite Sheet-export_24: 1616774584923473089
+      Cat Sprite Sheet-export_25: -8180873772625487321
+      Cat Sprite Sheet-export_26: -4120986805920147450
+      Cat Sprite Sheet-export_27: 1444437291471250905
+      Cat Sprite Sheet-export_28: -451723188005548944
+      Cat Sprite Sheet-export_29: 679405830238932450
+      Cat Sprite Sheet-export_3: -5132296542553873213
+      Cat Sprite Sheet-export_30: -5493275132234928083
+      Cat Sprite Sheet-export_31: 5126491011016191501
+      Cat Sprite Sheet-export_32: 7979622439586693828
+      Cat Sprite Sheet-export_33: -2327559248310241757
+      Cat Sprite Sheet-export_34: 8740863891566498734
+      Cat Sprite Sheet-export_35: 5213614204984461290
+      Cat Sprite Sheet-export_36: 3311785996960277438
+      Cat Sprite Sheet-export_37: 8414545474291318306
+      Cat Sprite Sheet-export_38: 5531925448994335378
+      Cat Sprite Sheet-export_39: 4802048321650836860
+      Cat Sprite Sheet-export_4: -911747234760912956
+      Cat Sprite Sheet-export_40: 6812250439602284172
+      Cat Sprite Sheet-export_41: 2179464155535473342
+      Cat Sprite Sheet-export_42: -7082565283390817060
+      Cat Sprite Sheet-export_43: 7104045038993120124
+      Cat Sprite Sheet-export_44: -1768179035596317932
+      Cat Sprite Sheet-export_45: -2423173961578591052
+      Cat Sprite Sheet-export_46: -7472342906717266119
+      Cat Sprite Sheet-export_47: 906906083088379973
+      Cat Sprite Sheet-export_48: -5805677060757204909
+      Cat Sprite Sheet-export_49: -4474794052456990184
+      Cat Sprite Sheet-export_5: 4114131870033367776
+      Cat Sprite Sheet-export_50: -4433259007523144753
+      Cat Sprite Sheet-export_51: 7024266044728511073
+      Cat Sprite Sheet-export_52: 8839577803973125636
+      Cat Sprite Sheet-export_53: 4500826368455624751
+      Cat Sprite Sheet-export_54: 325723072912153158
+      Cat Sprite Sheet-export_55: 4762929741559965220
+      Cat Sprite Sheet-export_56: -3987397652863217309
+      Cat Sprite Sheet-export_6: 4086745113199988424
+      Cat Sprite Sheet-export_7: -1366379089285508143
+      Cat Sprite Sheet-export_8: -8139159515590756793
+      Cat Sprite Sheet-export_9: 1018643358968701371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
