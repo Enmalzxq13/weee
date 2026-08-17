@@ -2683,6 +2683,10 @@ PrefabInstance:
       value: gatitos
       objectReference: {fileID: 0}
     - target: {fileID: 2232809838518536970, guid: 772d8a55a3ad1834fb47bf8f3c885192, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2232809838518536970, guid: 772d8a55a3ad1834fb47bf8f3c885192, type: 3}
       propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
@@ -2726,9 +2730,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2685391627934673852, guid: 772d8a55a3ad1834fb47bf8f3c885192, type: 3}
+      propertyPath: orthographic
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5594509010852057273, guid: 772d8a55a3ad1834fb47bf8f3c885192, type: 3}
       propertyPath: m_TagString
-      value: MainCamera
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 5767061495765539984, guid: 772d8a55a3ad1834fb47bf8f3c885192, type: 3}
       propertyPath: bulletSpeed
@@ -2741,6 +2749,14 @@ PrefabInstance:
     - target: {fileID: 8522947920288299743, guid: 772d8a55a3ad1834fb47bf8f3c885192, type: 3}
       propertyPath: m_Simulated
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8731650093628103254, guid: 772d8a55a3ad1834fb47bf8f3c885192, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.37
+      objectReference: {fileID: 0}
+    - target: {fileID: 8731650093628103254, guid: 772d8a55a3ad1834fb47bf8f3c885192, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.42
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 7798068585175316354, guid: 772d8a55a3ad1834fb47bf8f3c885192, type: 3}

@@ -2,25 +2,16 @@ using UnityEngine;
 
 public class corazon : MonoBehaviour
 {
-    vida Vida = new();
 
-    public int healAmount = 20;
+    public int healAmount = 15; // cantidad que cura
 
-    void OnTriggerEnter2D(Collider2D other)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (other.CompareTag("Player"))
+        vida player = collision.GetComponent<vida>();
+        if (player != null)
         {
-            zonacuracion health = other.GetComponent<zonacuracion>();
-            if (health != null)
-            {
-                Vida.Heal(healAmount);
-            }
-            Destroy(gameObject);
+            player.Heal(healAmount);
+            Destroy(gameObject); // elimina el corazón al recogerlo
         }
-
     }
-
-    
 }
-
-

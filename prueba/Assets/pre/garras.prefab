@@ -82,7 +82,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1415218195
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 8136301579582301499, guid: bc1f10715c8334747a3165fabff91efc, type: 3}
@@ -129,8 +129,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6b0022073a41224db9b034dab810142, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::garras
-  lifeTime: 2
-  damage: 4
+  lifeTime: 10
 --- !u!50 &4453447230232031170
 Rigidbody2D:
   serializedVersion: 5
