@@ -2693,7 +2693,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000477ff9eced7ba5abd776434b
+  m_ApplyToSortingLayers: 00000000477ff9eced7ba5abd776434b79932c20
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -6012,7 +6012,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3991634159561502309, guid: 4f6d942a80fb1db48adc0358add38c8c, type: 3}
       propertyPath: m_SortingLayerID
-      value: -1415218195
+      value: 539792249
       objectReference: {fileID: 0}
     - target: {fileID: 8936997497252451082, guid: 4f6d942a80fb1db48adc0358add38c8c, type: 3}
       propertyPath: m_LocalScale.x
@@ -6099,6 +6099,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjetoDanino
   damageToPlayer: 10
+  tiempoEntreAtaques: 1
 --- !u!70 &4063167375025520374
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -6146,7 +6147,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1183871025148643208, guid: 026dab1d8cdf7684fa266c0f28a964f3, type: 3}
       propertyPath: m_SortingLayer
-      value: 3
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1183871025148643208, guid: 026dab1d8cdf7684fa266c0f28a964f3, type: 3}
       propertyPath: m_SortingLayerID
@@ -6170,11 +6171,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6014668097966822683, guid: 026dab1d8cdf7684fa266c0f28a964f3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.75
+      value: -6.31
       objectReference: {fileID: 0}
     - target: {fileID: 6014668097966822683, guid: 026dab1d8cdf7684fa266c0f28a964f3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.13
+      value: 0.81
       objectReference: {fileID: 0}
     - target: {fileID: 6014668097966822683, guid: 026dab1d8cdf7684fa266c0f28a964f3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6218,6 +6219,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2117261025465190688, guid: 026dab1d8cdf7684fa266c0f28a964f3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5839667788889301508}
+    - targetCorrespondingSourceObject: {fileID: 2117261025465190688, guid: 026dab1d8cdf7684fa266c0f28a964f3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5839667788889301512}
+    - targetCorrespondingSourceObject: {fileID: 2117261025465190688, guid: 026dab1d8cdf7684fa266c0f28a964f3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5839667788889301513}
   m_SourcePrefab: {fileID: 100100000, guid: 026dab1d8cdf7684fa266c0f28a964f3, type: 3}
 --- !u!1 &5839667788889301507 stripped
 GameObject:
@@ -6236,9 +6243,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 496603f408aea1f41bda2dc603869690, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemigo2D
-  maxHealth: 100
+  maxHealth: 70
   damageToPlayer: 15
   damageFromClick: 20
+  tiempoEntreAtaques: 1
+  velocidadMovimiento: 6
+  estaPersiguiendo: 0
   animator: {fileID: 0}
 --- !u!70 &5839667788889301509
 CapsuleCollider2D:
@@ -6277,6 +6287,49 @@ CapsuleCollider2D:
   m_Offset: {x: 0.028183706, y: 0.0011743197}
   m_Size: {x: 0.23196274, y: 0.08658683}
   m_Direction: 1
+--- !u!50 &5839667788889301512
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5839667788889301507}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 4
+--- !u!114 &5839667788889301513
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5839667788889301507}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 421ae9e802612ab4abc487d690d6daba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectorDeJugador
+  rangoVision: 5
+  capasObstaculos:
+    serializedVersion: 2
+    m_Bits: 19
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
