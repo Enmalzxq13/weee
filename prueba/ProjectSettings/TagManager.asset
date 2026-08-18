@@ -47,6 +47,9 @@ TagManager:
   - name: mapa arriba
     uniqueID: 1262712535
     locked: 0
+  - name: medio
+    uniqueID: 539792249
+    locked: 0
   - name: pjs
     uniqueID: 2879749101
     locked: 0

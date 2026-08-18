@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class Enemigo2D : MonoBehaviour
 {
@@ -7,30 +8,78 @@ public class Enemigo2D : MonoBehaviour
     private int currentHealth;
 
     [Header("Configuración de Ataque")]
-    public int damageToPlayer = 15; // Cantidad "X" de daño que le hará al jugador
-    public int damageFromClick = 20; // Daño que recibe el enemigo por cada clic
+    public int damageToPlayer = 15;
+    public int damageFromClick = 20;
+    public float tiempoEntreAtaques = 1f;
 
-    [Header("Referencias de Animación")]
-    public Animator animator; // Arrastra aquí el Animator del enemigo desde el Inspector
-    private bool estaMuerto = false; // Evita que se repita la lógica de muerte
+    [Header("Configuración de Movimiento")]
+    public float velocidadMovimiento = 3.5f;
+    [HideInInspector] public bool estaPersiguiendo = false;
+
+    [Header("Referencias")]
+    public Animator animator;
+    private bool estaMuerto = false;
+    private Transform jugadorTransform;
+    private Coroutine rutinaDano;
+    private Rigidbody2D rb;
 
     void Start()
     {
         currentHealth = maxHealth;
+        rb = GetComponent<Rigidbody2D>();
 
-        // Intenta obtener el Animator automáticamente si no se asignó en el Inspector
         if (animator == null)
         {
             animator = GetComponent<Animator>();
         }
+
+        GameObject jugadorObj = GameObject.FindGameObjectWithTag("Player");
+        if (jugadorObj != null)
+        {
+            jugadorTransform = jugadorObj.transform;
+        }
     }
 
-    // 1. Detecta el clic del ratón sobre el enemigo para hacerle daño
+    void FixedUpdate()
+    {
+        if (estaMuerto || !estaPersiguiendo || jugadorTransform == null) return;
+
+        MoverHaciaJugador();
+    }
+
+    // Función que manda a llamar el script del Raycast para activar/desactivar el movimiento y la animación
+    public void DefinirPersiguiendo(bool estado)
+    {
+        estaPersiguiendo = estado;
+
+        if (animator != null)
+        {
+            animator.SetBool("corriendo", estado);
+        }
+
+        if (!estado && rb != null)
+        {
+            // Si deja de perseguir, detiene el avance horizontal de golpe
+            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+        }
+    }
+
+    void MoverHaciaJugador()
+    {
+        float direccionX = jugadorTransform.position.x > transform.position.x ? 1 : -1;
+
+        rb.linearVelocity = new Vector2(direccionX * velocidadMovimiento, rb.linearVelocity.y);
+
+        // Voltea el sprite (Flip) horizontalmente
+        if (direccionX > 0)
+            transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+        else if (direccionX < 0)
+            transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+    }
+
     private void OnMouseDown()
     {
-        // Si ya está muerto, no debe seguir recibiendo daño ni clics
         if (estaMuerto) return;
-
         TakeDamage(damageFromClick);
     }
 
@@ -39,10 +88,9 @@ public class Enemigo2D : MonoBehaviour
         currentHealth -= amount;
         if (currentHealth < 0) currentHealth = 0;
 
-        // Dispara el Trigger de la animación de recibir daño si aún sigue vivo
         if (currentHealth > 0 && animator != null)
         {
-            animator.SetTrigger("recibirDano"); // Asegúrate de que el Trigger en Unity se llame exactamente igual
+            animator.SetTrigger("recibirDano");
         }
 
         if (currentHealth <= 0 && !estaMuerto)
@@ -55,41 +103,58 @@ public class Enemigo2D : MonoBehaviour
     {
         estaMuerto = true;
 
-        // Desactivamos el Collider para que el enemigo no siga chocando ni reciba clics mientras muere
-        Collider2D collider = GetComponent<Collider2D>();
-        if (collider != null)
-        {
-            collider.enabled = false;
-        }
+        if (rutinaDano != null) StopCoroutine(rutinaDano);
+        if (rb != null) rb.linearVelocity = Vector2.zero;
 
-        // Dispara la animación de muerte
+        Collider2D collider = GetComponent<Collider2D>();
+        if (collider != null) collider.enabled = false;
+
         if (animator != null)
         {
-            animator.SetTrigger("morir"); // Asegúrate de que el Trigger en Unity se llame exactamente igual
+            animator.SetBool("corriendo", false);
+            animator.SetTrigger("morir");
         }
 
-        // NOTA: Si tu animación de muerte dura un tiempo, destruimos el objeto después de un breve retraso.
-        // Cambia el '0.5f' por la duración exacta en segundos de tu animación de muerte.
         Destroy(gameObject, 0.5f);
     }
 
-    // 2. Hace daño al jugador cuando entra en contacto físico con él
+    public bool EstaMuerto()
+    {
+        return estaMuerto;
+    }
+
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        // Si el enemigo está muerto, no debería hacer daño al jugador
         if (estaMuerto) return;
 
-        // Verifica si el objeto con el que chocó tiene la etiqueta "Player"
         if (collision.gameObject.CompareTag("Player"))
         {
-            // Busca tu script 'vida' en el objeto del jugador
             vida playerHealth = collision.gameObject.GetComponent<vida>();
-
             if (playerHealth != null)
             {
-                // Llama directamente a tu función para aplicarle daño e iniciar tus efectos
-                playerHealth.TakeDamage(damageToPlayer);
+                rutinaDano = StartCoroutine(HacerDanoConstante(playerHealth));
             }
+        }
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            if (rutinaDano != null)
+            {
+                StopCoroutine(rutinaDano);
+                rutinaDano = null;
+            }
+        }
+    }
+
+    IEnumerator HacerDanoConstante(vida playerHealth)
+    {
+        while (true)
+        {
+            playerHealth.TakeDamage(damageToPlayer);
+            yield return new WaitForSeconds(tiempoEntreAtaques);
         }
     }
 }
