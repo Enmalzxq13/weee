@@ -1,8 +1,9 @@
 using UnityEngine;
 
-public class garras : MonoBehaviour
+public class Garras : MonoBehaviour
 {
     public float lifeTime = 2f;
+    public int damage = 10; // daño que hace la garra
 
     void Start()
     {
@@ -15,10 +16,18 @@ public class garras : MonoBehaviour
         // Evitar que se destruya al chocar con el jugador
         if (collision.gameObject.CompareTag("Player")) return;
 
-        // Destruir al chocar con cualquier otra cosa
+        // Si choca con un enemigo, le aplica daño
+        enemigo enemy = collision.gameObject.GetComponent<enemigo>();
+        if (enemy != null)
+        {
+            enemy.TakeDamage(damage);
+        }
+
+        // Destruir la garra al chocar con cualquier cosa
         Destroy(gameObject);
     }
 }
+
 
 
 
