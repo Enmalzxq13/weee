@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: d59f722906ddfca4999455ac814f91ca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7943757321257122632
+    second: Desplasamiento horizonta Cargal-Sheet_0
+  - first:
+      213: 4432817813658142557
+    second: Desplasamiento horizonta Cargal-Sheet_1
+  - first:
+      213: 1934540292264375008
+    second: Desplasamiento horizonta Cargal-Sheet_2
+  - first:
+      213: 2373500395856296430
+    second: Desplasamiento horizonta Cargal-Sheet_3
+  - first:
+      213: -1319631706955300030
+    second: Desplasamiento horizonta Cargal-Sheet_4
+  - first:
+      213: -5369159624077128776
+    second: Desplasamiento horizonta Cargal-Sheet_5
+  - first:
+      213: 6657177362448789361
+    second: Desplasamiento horizonta Cargal-Sheet_6
+  - first:
+      213: 769259865841882616
+    second: Desplasamiento horizonta Cargal-Sheet_7
+  - first:
+      213: -588297241834932937
+    second: Desplasamiento horizonta Cargal-Sheet_8
+  - first:
+      213: -1206390994884243340
+    second: Desplasamiento horizonta Cargal-Sheet_9
+  - first:
+      213: -6474817043750794238
+    second: Desplasamiento horizonta Cargal-Sheet_10
+  - first:
+      213: -2842257449127361580
+    second: Desplasamiento horizonta Cargal-Sheet_11
+  - first:
+      213: -664383009855215047
+    second: Desplasamiento horizonta Cargal-Sheet_12
+  - first:
+      213: 8258255808345978906
+    second: Desplasamiento horizonta Cargal-Sheet_13
+  - first:
+      213: 3627493513396909126
+    second: Desplasamiento horizonta Cargal-Sheet_14
+  - first:
+      213: 7503093794681528916
+    second: Desplasamiento horizonta Cargal-Sheet_15
+  - first:
+      213: -3018202929076193061
+    second: Desplasamiento horizonta Cargal-Sheet_16
+  - first:
+      213: -6290522562925075428
+    second: Desplasamiento horizonta Cargal-Sheet_17
+  - first:
+      213: 3352607212057168140
+    second: Desplasamiento horizonta Cargal-Sheet_18
+  - first:
+      213: -5290136405056260673
+    second: Desplasamiento horizonta Cargal-Sheet_19
+  - first:
+      213: 2926508169332932107
+    second: Desplasamiento horizonta Cargal-Sheet_20
+  - first:
+      213: 4009051098968839653
+    second: Desplasamiento horizonta Cargal-Sheet_21
+  - first:
+      213: 1557251875454911498
+    second: Desplasamiento horizonta Cargal-Sheet_22
+  - first:
+      213: -2325781845348507018
+    second: Desplasamiento horizonta Cargal-Sheet_23
+  - first:
+      213: 5760400548138037117
+    second: Desplasamiento horizonta Cargal-Sheet_24
+  - first:
+      213: -7630937791058256890
+    second: Desplasamiento horizonta Cargal-Sheet_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b48f8cddca12c190800000000000000
+      internalID: -7943757321257122632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d570e11c058848d30800000000000000
+      internalID: 4432817813658142557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2391c652ed8da10800000000000000
+      internalID: 1934540292264375008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee97341e80e50f020800000000000000
+      internalID: 2373500395856296430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 160
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243469844f9bfade0800000000000000
+      internalID: -1319631706955300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 110
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb4388d4c9ec75b0800000000000000
+      internalID: -5369159624077128776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 124
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f28873a8b036c50800000000000000
+      internalID: 6657177362448789361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 124
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f55873b5c5fcaa00800000000000000
+      internalID: 769259865841882616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 105
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735361686c2f5d7f0800000000000000
+      internalID: -588297241834932937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 127
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470d1b928c9024fe0800000000000000
+      internalID: -1206390994884243340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 113
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20cc6992434d426a0800000000000000
+      internalID: -6474817043750794238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 127
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d34e80b8e54e88d0800000000000000
+      internalID: -2842257449127361580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 108
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a66ce2c23a7c6f0800000000000000
+      internalID: -664383009855215047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 104
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18b4c057e73b9270800000000000000
+      internalID: 8258255808345978906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 113
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6447e039122775230800000000000000
+      internalID: 3627493513396909126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 113
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4522e6c9d08502860800000000000000
+      internalID: 7503093794681528916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 65
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8be585d603d16d0800000000000000
+      internalID: -3018202929076193061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 65
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c146541ce0393b8a0800000000000000
+      internalID: -6290522562925075428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 65
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09841a1f7ad68e20800000000000000
+      internalID: 3352607212057168140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 65
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5724bc7f8a596b0800000000000000
+      internalID: -5290136405056260673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 65
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e3e59bcab0d9820800000000000000
+      internalID: 2926508169332932107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 17
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e55d60dbb203a730800000000000000
+      internalID: 4009051098968839653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 19
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a040d4e74587c9510800000000000000
+      internalID: 1557251875454911498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 17
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67223f2fbb929bfd0800000000000000
+      internalID: -2325781845348507018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 18
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fabb357cd01ff40800000000000000
+      internalID: 5760400548138037117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desplasamiento horizonta Cargal-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 17
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c5edc6286791690800000000000000
+      internalID: -7630937791058256890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Desplasamiento horizonta Cargal-Sheet_0: -7943757321257122632
+      Desplasamiento horizonta Cargal-Sheet_1: 4432817813658142557
+      Desplasamiento horizonta Cargal-Sheet_10: -6474817043750794238
+      Desplasamiento horizonta Cargal-Sheet_11: -2842257449127361580
+      Desplasamiento horizonta Cargal-Sheet_12: -664383009855215047
+      Desplasamiento horizonta Cargal-Sheet_13: 8258255808345978906
+      Desplasamiento horizonta Cargal-Sheet_14: 3627493513396909126
+      Desplasamiento horizonta Cargal-Sheet_15: 7503093794681528916
+      Desplasamiento horizonta Cargal-Sheet_16: -3018202929076193061
+      Desplasamiento horizonta Cargal-Sheet_17: -6290522562925075428
+      Desplasamiento horizonta Cargal-Sheet_18: 3352607212057168140
+      Desplasamiento horizonta Cargal-Sheet_19: -5290136405056260673
+      Desplasamiento horizonta Cargal-Sheet_2: 1934540292264375008
+      Desplasamiento horizonta Cargal-Sheet_20: 2926508169332932107
+      Desplasamiento horizonta Cargal-Sheet_21: 4009051098968839653
+      Desplasamiento horizonta Cargal-Sheet_22: 1557251875454911498
+      Desplasamiento horizonta Cargal-Sheet_23: -2325781845348507018
+      Desplasamiento horizonta Cargal-Sheet_24: 5760400548138037117
+      Desplasamiento horizonta Cargal-Sheet_25: -7630937791058256890
+      Desplasamiento horizonta Cargal-Sheet_3: 2373500395856296430
+      Desplasamiento horizonta Cargal-Sheet_4: -1319631706955300030
+      Desplasamiento horizonta Cargal-Sheet_5: -5369159624077128776
+      Desplasamiento horizonta Cargal-Sheet_6: 6657177362448789361
+      Desplasamiento horizonta Cargal-Sheet_7: 769259865841882616
+      Desplasamiento horizonta Cargal-Sheet_8: -588297241834932937
+      Desplasamiento horizonta Cargal-Sheet_9: -1206390994884243340
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

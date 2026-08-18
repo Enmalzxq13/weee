@@ -43,13 +43,12 @@ GameObject:
   - component: {fileID: 2907138219581036948}
   - component: {fileID: 1188097521359011994}
   - component: {fileID: 8522947920288299743}
-  - component: {fileID: 7798068585175316354}
-  - component: {fileID: 4265847895037551988}
-  - component: {fileID: 1110664508699448564}
-  - component: {fileID: 5767061495765539984}
+  - component: {fileID: 548307780320677613}
+  - component: {fileID: 6450882344198731958}
+  - component: {fileID: 997093054384319016}
   m_Layer: 0
   m_Name: gatitos
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -118,7 +117,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -1415218195
-  m_SortingLayer: 2
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -5132296542553873213, guid: 0cc2ba3d9c19ea948a0fb56f79686bbf, type: 3}
@@ -180,8 +179,27 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!70 &7798068585175316354
-CapsuleCollider2D:
+--- !u!114 &548307780320677613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2232809838518536970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a669b2d57d44b1441aacf50fa1acb313, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::vida
+  maxHealth: 100
+  currentHealth: 50
+  healthBar: {fileID: 0}
+  fillImage: {fileID: 0}
+  gameOverPanel: {fileID: 0}
+  animator: {fileID: 1188097521359011994}
+  spriteRenderer: {fileID: 2907138219581036948}
+--- !u!61 &6450882344198731958
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -214,10 +232,19 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.118700996, y: 0}
-  m_Size: {x: 1.7343688, y: 1.8547175}
-  m_Direction: 0
---- !u!114 &4265847895037551988
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.22, y: 1.2202979}
+    newSize: {x: 1.22, y: 1.2202979}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.22, y: 1.2202979}
+  m_EdgeRadius: 0
+--- !u!114 &997093054384319016
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -226,39 +253,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 2232809838518536970}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d7e92c2d0802c2459766776ceede7c9, type: 3}
+  m_Script: {fileID: 11500000, guid: 5278110c30f83ff499683fdb21f41c1b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::movimiento
+  m_EditorClassIdentifier: Assembly-CSharp::Movimientofull
   speed: 5
---- !u!114 &1110664508699448564
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2232809838518536970}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c6bbbef6e838c1844a86839e8bc2138e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::movekit
-  speed: 5
---- !u!114 &5767061495765539984
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2232809838518536970}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3592584d7a8c79c4b9df8b6695470cd0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::animatake
   bulletPrefab: {fileID: 1873697318975709451, guid: 46a259ee9daf75b4880aca238bec411e, type: 3}
   firePointRight: {fileID: 1661801455228314068}
   firePointLeft: {fileID: 5631088562777539718}
-  bulletSpeed: 1
+  bulletSpeed: 10
 --- !u!1 &5594509010852057273
 GameObject:
   m_ObjectHideFlags: 0
@@ -273,7 +275,7 @@ GameObject:
   - component: {fileID: 9158811970117923298}
   m_Layer: 0
   m_Name: Camera
-  m_TagString: Untagged
+  m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -287,7 +289,7 @@ Transform:
   m_GameObject: {fileID: 5594509010852057273}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.08, y: 0.60983485, z: -11.33}
+  m_LocalPosition: {x: 0.37, y: 1.42, z: -11.33}
   m_LocalScale: {x: 1.0752689, y: 1.1498821, z: 1.2130107}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -328,7 +330,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5.445518
+  orthographic size: 3
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2

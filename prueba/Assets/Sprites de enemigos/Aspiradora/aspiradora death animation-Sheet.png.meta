@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: d145b33fbf8c83f4cb90008cb0b70dcd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5782224338394913995
+    second: aspiradora death animation-Sheet_0
+  - first:
+      213: -1297203242612135250
+    second: aspiradora death animation-Sheet_1
+  - first:
+      213: 4018753784528773192
+    second: aspiradora death animation-Sheet_2
+  - first:
+      213: -5767835938440765708
+    second: aspiradora death animation-Sheet_3
+  - first:
+      213: -3351270284156269368
+    second: aspiradora death animation-Sheet_4
+  - first:
+      213: 3626868582198833477
+    second: aspiradora death animation-Sheet_5
+  - first:
+      213: -5578424219639778468
+    second: aspiradora death animation-Sheet_6
+  - first:
+      213: -7727700583721570190
+    second: aspiradora death animation-Sheet_7
+  - first:
+      213: 8508561207394716324
+    second: aspiradora death animation-Sheet_8
+  - first:
+      213: 5172329774575684655
+    second: aspiradora death animation-Sheet_9
+  - first:
+      213: -6889791608019205795
+    second: aspiradora death animation-Sheet_10
+  - first:
+      213: -765422928259177963
+    second: aspiradora death animation-Sheet_11
+  - first:
+      213: -6763795760953005933
+    second: aspiradora death animation-Sheet_12
+  - first:
+      213: -7481159253812043101
+    second: aspiradora death animation-Sheet_13
+  - first:
+      213: -462436900414376130
+    second: aspiradora death animation-Sheet_14
+  - first:
+      213: 882579062889117303
+    second: aspiradora death animation-Sheet_15
+  - first:
+      213: -2369718752209525028
+    second: aspiradora death animation-Sheet_16
+  - first:
+      213: -4019457702078462669
+    second: aspiradora death animation-Sheet_17
+  - first:
+      213: -5423402814824773604
+    second: aspiradora death animation-Sheet_18
+  - first:
+      213: -2597325017330305604
+    second: aspiradora death animation-Sheet_19
+  - first:
+      213: -8519728571885786533
+    second: aspiradora death animation-Sheet_20
+  - first:
+      213: -4917654650296994636
+    second: aspiradora death animation-Sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5336a5a899961cfa0800000000000000
+      internalID: -5782224338394913995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa6e9216886ffde0800000000000000
+      internalID: -1297203242612135250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 160
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8402896564b75c730800000000000000
+      internalID: 4018753784528773192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 158
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe9186f5c784ffa0800000000000000
+      internalID: -5767835938440765708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 156
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc0b8eae65ed71d0800000000000000
+      internalID: -3351270284156269368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 161
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5417cf072c9355230800000000000000
+      internalID: 3626868582198833477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 113
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c537fed5ab47592b0800000000000000
+      internalID: -5578424219639778468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 113
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27072b02341b1c490800000000000000
+      internalID: -7727700583721570190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 113
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa4e6c765b741670800000000000000
+      internalID: 8508561207394716324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 121
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c82ca968ec7c740800000000000000
+      internalID: 5172329774575684655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 129
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d514c83490b8260a0800000000000000
+      internalID: -6889791608019205795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 113
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5122c22f6eba065f0800000000000000
+      internalID: -765422928259177963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 113
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3986a1f679b2222a0800000000000000
+      internalID: -6763795760953005933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 65
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a22868ab459d2890800000000000000
+      internalID: -7481159253812043101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 65
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37b4c3d6181599f0800000000000000
+      internalID: -462436900414376130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 65
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776f3b94bfc8f3c00800000000000000
+      internalID: 882579062889117303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 65
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd628f4a9511d1fd0800000000000000
+      internalID: -2369718752209525028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 65
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335c7e514840838c0800000000000000
+      internalID: -4019457702078462669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 13
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c180484dfd33cb4b0800000000000000
+      internalID: -5423402814824773604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 12
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5bacf68a274fbd0800000000000000
+      internalID: -2597325017330305604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 12
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a600ad008d3c980800000000000000
+      internalID: -8519728571885786533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora death animation-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 17
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4fff0862bf0cbb0800000000000000
+      internalID: -4917654650296994636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      aspiradora death animation-Sheet_0: -5782224338394913995
+      aspiradora death animation-Sheet_1: -1297203242612135250
+      aspiradora death animation-Sheet_10: -6889791608019205795
+      aspiradora death animation-Sheet_11: -765422928259177963
+      aspiradora death animation-Sheet_12: -6763795760953005933
+      aspiradora death animation-Sheet_13: -7481159253812043101
+      aspiradora death animation-Sheet_14: -462436900414376130
+      aspiradora death animation-Sheet_15: 882579062889117303
+      aspiradora death animation-Sheet_16: -2369718752209525028
+      aspiradora death animation-Sheet_17: -4019457702078462669
+      aspiradora death animation-Sheet_18: -5423402814824773604
+      aspiradora death animation-Sheet_19: -2597325017330305604
+      aspiradora death animation-Sheet_2: 4018753784528773192
+      aspiradora death animation-Sheet_20: -8519728571885786533
+      aspiradora death animation-Sheet_21: -4917654650296994636
+      aspiradora death animation-Sheet_3: -5767835938440765708
+      aspiradora death animation-Sheet_4: -3351270284156269368
+      aspiradora death animation-Sheet_5: 3626868582198833477
+      aspiradora death animation-Sheet_6: -5578424219639778468
+      aspiradora death animation-Sheet_7: -7727700583721570190
+      aspiradora death animation-Sheet_8: 8508561207394716324
+      aspiradora death animation-Sheet_9: 5172329774575684655
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

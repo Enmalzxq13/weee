@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 14d559ab8b51a96458c706620e2577c5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5785664427229451095
+    second: aspiradora modelo hacia arriba-Sheet_0
+  - first:
+      213: -8778984888409350963
+    second: aspiradora modelo hacia arriba-Sheet_1
+  - first:
+      213: -39721764202832222
+    second: aspiradora modelo hacia arriba-Sheet_2
+  - first:
+      213: -6405189209136837554
+    second: aspiradora modelo hacia arriba-Sheet_3
+  - first:
+      213: -6626144938712863324
+    second: aspiradora modelo hacia arriba-Sheet_4
+  - first:
+      213: -5977791378247616122
+    second: aspiradora modelo hacia arriba-Sheet_5
+  - first:
+      213: 1380864542525007656
+    second: aspiradora modelo hacia arriba-Sheet_6
+  - first:
+      213: -8116548585099346658
+    second: aspiradora modelo hacia arriba-Sheet_7
+  - first:
+      213: -8885973227885594998
+    second: aspiradora modelo hacia arriba-Sheet_8
+  - first:
+      213: 7118462783637561659
+    second: aspiradora modelo hacia arriba-Sheet_9
+  - first:
+      213: -7495773980229761315
+    second: aspiradora modelo hacia arriba-Sheet_10
+  - first:
+      213: -187252097087422349
+    second: aspiradora modelo hacia arriba-Sheet_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 17
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acef517bd035bfa0800000000000000
+      internalID: -5785664427229451095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 17
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc96ddc1c7ca2680800000000000000
+      internalID: -8778984888409350963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 17
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae96d21441e27ff0800000000000000
+      internalID: -39721764202832222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 17
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ccb36b9523c17a0800000000000000
+      internalID: -6405189209136837554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 17
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad64c9f8443b04a0800000000000000
+      internalID: -6626144938712863324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 17
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6897826c96e9a0da0800000000000000
+      internalID: -5977791378247616122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 17
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827a22c3cf0d92310800000000000000
+      internalID: 1380864542525007656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 17
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d34fea01a3c5f80800000000000000
+      internalID: -8116548585099346658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 17
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a867f3cdd6eaea480800000000000000
+      internalID: -8885973227885594998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 17
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b312e8dbf2cd9c260800000000000000
+      internalID: 7118462783637561659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 17
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd60acf7749a9f790800000000000000
+      internalID: -7495773980229761315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: aspiradora modelo hacia arriba-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 17
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37048a5b53fb66df0800000000000000
+      internalID: -187252097087422349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      aspiradora modelo hacia arriba-Sheet_0: -5785664427229451095
+      aspiradora modelo hacia arriba-Sheet_1: -8778984888409350963
+      aspiradora modelo hacia arriba-Sheet_10: -7495773980229761315
+      aspiradora modelo hacia arriba-Sheet_11: -187252097087422349
+      aspiradora modelo hacia arriba-Sheet_2: -39721764202832222
+      aspiradora modelo hacia arriba-Sheet_3: -6405189209136837554
+      aspiradora modelo hacia arriba-Sheet_4: -6626144938712863324
+      aspiradora modelo hacia arriba-Sheet_5: -5977791378247616122
+      aspiradora modelo hacia arriba-Sheet_6: 1380864542525007656
+      aspiradora modelo hacia arriba-Sheet_7: -8116548585099346658
+      aspiradora modelo hacia arriba-Sheet_8: -8885973227885594998
+      aspiradora modelo hacia arriba-Sheet_9: 7118462783637561659
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

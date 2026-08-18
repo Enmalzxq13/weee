@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: d425a08b23bd6a944adebc8c7bcf6ded
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5857708455526651394
+    second: carga hacia arriba-Sheet_0
+  - first:
+      213: -6380634841598934976
+    second: carga hacia arriba-Sheet_1
+  - first:
+      213: 4680148478657313997
+    second: carga hacia arriba-Sheet_2
+  - first:
+      213: 6325203544742389047
+    second: carga hacia arriba-Sheet_3
+  - first:
+      213: 1383999424095729593
+    second: carga hacia arriba-Sheet_4
+  - first:
+      213: 4497789949641741820
+    second: carga hacia arriba-Sheet_5
+  - first:
+      213: -4021186236672679994
+    second: carga hacia arriba-Sheet_6
+  - first:
+      213: -4125826841049403084
+    second: carga hacia arriba-Sheet_7
+  - first:
+      213: 4950740389745154355
+    second: carga hacia arriba-Sheet_8
+  - first:
+      213: -8556294353102832705
+    second: carga hacia arriba-Sheet_9
+  - first:
+      213: 5485397153201834746
+    second: carga hacia arriba-Sheet_10
+  - first:
+      213: 373787038770110100
+    second: carga hacia arriba-Sheet_11
+  - first:
+      213: -357763695969019115
+    second: carga hacia arriba-Sheet_12
+  - first:
+      213: -3776137250670292636
+    second: carga hacia arriba-Sheet_13
+  - first:
+      213: 5022089385099060503
+    second: carga hacia arriba-Sheet_14
+  - first:
+      213: 3754095710742308942
+    second: carga hacia arriba-Sheet_15
+  - first:
+      213: 7731168257321920376
+    second: carga hacia arriba-Sheet_16
+  - first:
+      213: -726965965396232735
+    second: carga hacia arriba-Sheet_17
+  - first:
+      213: -6746056842410223663
+    second: carga hacia arriba-Sheet_18
+  - first:
+      213: 1280140892196613131
+    second: carga hacia arriba-Sheet_19
+  - first:
+      213: -8896323067287505256
+    second: carga hacia arriba-Sheet_20
+  - first:
+      213: 3089031578369459586
+    second: carga hacia arriba-Sheet_21
+  - first:
+      213: -1117174808074133592
+    second: carga hacia arriba-Sheet_22
+  - first:
+      213: -7346420657459278798
+    second: carga hacia arriba-Sheet_23
+  - first:
+      213: -5753772960688011000
+    second: carga hacia arriba-Sheet_24
+  - first:
+      213: 4618325521277988583
+    second: carga hacia arriba-Sheet_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206d7790ec2ca4150800000000000000
+      internalID: 5857708455526651394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040c309ea6e6377a0800000000000000
+      internalID: -6380634841598934976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc347eae3a33f040800000000000000
+      internalID: 4680148478657313997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 161
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73569609c13a7c750800000000000000
+      internalID: 6325203544742389047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 160
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7329ab424f43310800000000000000
+      internalID: 1383999424095729593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 110
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5d7bef02c5b6e30800000000000000
+      internalID: 4497789949641741820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 124
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf5f634c60e138c0800000000000000
+      internalID: -4021186236672679994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 124
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4317a7ef85e1eb6c0800000000000000
+      internalID: -4125826841049403084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 105
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33950f1872094b440800000000000000
+      internalID: 4950740389745154355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 127
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbff997e9fe14980800000000000000
+      internalID: -8556294353102832705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 113
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afac880e5ab002c40800000000000000
+      internalID: 5485397153201834746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 127
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e9983d455ff2500800000000000000
+      internalID: 373787038770110100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 108
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b5c3460d7f80bf0800000000000000
+      internalID: -357763695969019115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 104
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4615da66d27789bc0800000000000000
+      internalID: -3776137250670292636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 114
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715e61500bb02b540800000000000000
+      internalID: 5022089385099060503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 110
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48ec9ba82a391430800000000000000
+      internalID: 3754095710742308942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 58
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877e27c8190aa4b60800000000000000
+      internalID: 7731168257321920376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 52
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e532cc5e4c49e5f0800000000000000
+      internalID: -726965965396232735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 49
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d79b814b013162a0800000000000000
+      internalID: -6746056842410223663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 54
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ca4d5eb59f3c110800000000000000
+      internalID: 1280140892196613131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 48
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896f6371e49e98480800000000000000
+      internalID: -8896323067287505256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 57
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2850da8aad17eda20800000000000000
+      internalID: 3089031578369459586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 51
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8afd9bc5e6ffe70f0800000000000000
+      internalID: -1117174808074133592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 12
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c4c85c5554c0a90800000000000000
+      internalID: -7346420657459278798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80981ff1afd7620b0800000000000000
+      internalID: -5753772960688011000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carga hacia arriba-Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 9
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee25e8b796971040800000000000000
+      internalID: 4618325521277988583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      carga hacia arriba-Sheet_0: 5857708455526651394
+      carga hacia arriba-Sheet_1: -6380634841598934976
+      carga hacia arriba-Sheet_10: 5485397153201834746
+      carga hacia arriba-Sheet_11: 373787038770110100
+      carga hacia arriba-Sheet_12: -357763695969019115
+      carga hacia arriba-Sheet_13: -3776137250670292636
+      carga hacia arriba-Sheet_14: 5022089385099060503
+      carga hacia arriba-Sheet_15: 3754095710742308942
+      carga hacia arriba-Sheet_16: 7731168257321920376
+      carga hacia arriba-Sheet_17: -726965965396232735
+      carga hacia arriba-Sheet_18: -6746056842410223663
+      carga hacia arriba-Sheet_19: 1280140892196613131
+      carga hacia arriba-Sheet_2: 4680148478657313997
+      carga hacia arriba-Sheet_20: -8896323067287505256
+      carga hacia arriba-Sheet_21: 3089031578369459586
+      carga hacia arriba-Sheet_22: -1117174808074133592
+      carga hacia arriba-Sheet_23: -7346420657459278798
+      carga hacia arriba-Sheet_24: -5753772960688011000
+      carga hacia arriba-Sheet_25: 4618325521277988583
+      carga hacia arriba-Sheet_3: 6325203544742389047
+      carga hacia arriba-Sheet_4: 1383999424095729593
+      carga hacia arriba-Sheet_5: 4497789949641741820
+      carga hacia arriba-Sheet_6: -4021186236672679994
+      carga hacia arriba-Sheet_7: -4125826841049403084
+      carga hacia arriba-Sheet_8: 4950740389745154355
+      carga hacia arriba-Sheet_9: -8556294353102832705
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
