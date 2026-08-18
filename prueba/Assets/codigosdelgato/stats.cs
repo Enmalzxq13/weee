@@ -2,10 +2,13 @@ using UnityEngine;
 
 public class stats : MonoBehaviour
 {
+
+    [Header("Stats del jugador")]
     public int attack = 10;
     public int maxHealth = 100;
     public int currentHealth;
 
+    [Header("Kills")]
     public int kills = 0;
     public int killsToUpgrade = 10;
 
@@ -14,13 +17,7 @@ public class stats : MonoBehaviour
     void Start()
     {
         currentHealth = maxHealth;
-
-        // Guardamos referencia al UpgradeManager
         upgradeManager = FindObjectOfType<mejoria>();
-        if (upgradeManager == null)
-        {
-            Debug.LogError(" No se encontró el script 'mejoria' en la escena.");
-        }
     }
 
     public void RegisterKill()
@@ -28,10 +25,11 @@ public class stats : MonoBehaviour
         kills++;
         Debug.Log("Enemigos derrotados: " + kills);
 
+
+
         if (kills >= killsToUpgrade)
         {
-            kills = 0; // reinicia el contador
-
+            kills = 0;
             if (upgradeManager != null)
             {
                 upgradeManager.OpenUpgradeMenu();
@@ -57,5 +55,3 @@ public class stats : MonoBehaviour
         }
     }
 }
-
-
