@@ -14,7 +14,7 @@ public class botonesUI : MonoBehaviour
 
     public void ExitToMenu()
     {
-        SceneManager.LoadScene(mainMenuScene);
+        SceneManager.LoadScene("Menu");
         Time.timeScale = 1f;
     }
 }
