@@ -41,7 +41,7 @@ public class menupausa : MonoBehaviour
     public void ExitToMenu()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene(mainMenuScene);
+        SceneManager.LoadScene("Menu");
     }
 
     public void QuitGame()
