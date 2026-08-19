@@ -31,9 +31,11 @@ public class enemigo : MonoBehaviour
         if (player != null)
         {
             player.RegisterKill();
+            GetComponent<MovimientoYAnimacionEnemigo>().Morir();
         }
 
-        Destroy(gameObject);
+        Destroy(gameObject, 0.5f);
     }
+
 }
 
